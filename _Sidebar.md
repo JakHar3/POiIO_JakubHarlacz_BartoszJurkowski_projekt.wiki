@@ -5,3 +5,5 @@
 * ["Familiada" program TV]("Familiada"-program-TV)
 
 * [Jeopardy!® Trivia TV Game Show](Jeopardy!®-Trivia-TV-Game-Show)
+
+* [Podsumowanie - założenia projektowe](Podsumowanie-‐-założenia-projektowe)
