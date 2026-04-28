@@ -13,7 +13,7 @@ Wady:
 - brak dubbingu
 - mała pula pytań
 
-                                        <img width="384" height="261" alt="image" src="https://github.com/JakHar3/POiIO_JakubHarlacz_BartoszJurkowski_projekt/blob/main/photos/karol.jpg" />
+<img width="384" height="261" alt="image" src="https://github.com/JakHar3/POiIO_JakubHarlacz_BartoszJurkowski_projekt/blob/main/photos/karol.jpg" />
 
 
 
