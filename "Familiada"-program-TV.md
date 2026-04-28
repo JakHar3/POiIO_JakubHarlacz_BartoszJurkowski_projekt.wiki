@@ -10,3 +10,5 @@ Premierowe odcinki można oglądać w soboty i niedziele o godzinie 14:00 w TVP2
 **Rekordy i wygrane: **
 Główna nagroda w finale wynosi obecnie ponad 25 000 zł (składa się na nią 15 000 zł nagrody głównej oraz kwota za punkty zdobyte w pierwszej części programu).
 
+<img width="384" height="261" alt="image" src="https://github.com/JakHar3/POiIO_JakubHarlacz_BartoszJurkowski_projekt/blob/main/familiada.jpg" />
+
