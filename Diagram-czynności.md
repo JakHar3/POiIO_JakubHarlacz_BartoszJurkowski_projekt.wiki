@@ -1,3 +1,3 @@
 Diagram czynności
 
-<img width="384" height="261" alt="image" src="https://github.com/JakHar3/POiIO_JakubHarlacz_BartoszJurkowski_projekt/blob/main/photos/jeopardy.jpg" />
+<img alt="diagram_czyn.png" data-hpc="true" src="https://github.com/JakHar3/POiIO_JakubHarlacz_BartoszJurkowski_projekt/blob/main/photos/diagram_czyn.png?raw=true" style="max-width: 100%;">
