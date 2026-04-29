@@ -10,4 +10,4 @@
 
 ## Architektura programu
 
-* [Diagram przypadków użycia](Diagram przypadków użycia)
+* [Diagram przypadków użycia](Diagram-przypadków-użycia)
