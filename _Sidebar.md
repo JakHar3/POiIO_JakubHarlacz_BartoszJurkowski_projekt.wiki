@@ -13,3 +13,5 @@
 * [Diagram przypadków użycia](Diagram-przypadków-użycia)
 
 * [Diagram czynności](Diagram-czynności)
+
+* [Diagram klas](Diagram-klas)
