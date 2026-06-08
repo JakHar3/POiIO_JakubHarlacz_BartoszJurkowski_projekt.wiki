@@ -1,0 +1,1 @@
+<img alt="diagram_klas.png" data-hpc="true" src="https://github.com/JakHar3/POiIO_JakubHarlacz_BartoszJurkowski_projekt/blob/main/photos/diagram_klas.png?raw=true" style="max-width: 100%;">
