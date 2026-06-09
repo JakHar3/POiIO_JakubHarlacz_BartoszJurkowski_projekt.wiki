@@ -1,10 +1,8 @@
-# Familiada — gra inspirowana teleturniejem
+# Familiada
 
 ## Opis projektu
 
 Projekt jest aplikacją rozrywkową wzorowaną na formule popularnych teleturniejów rodzinnych, takich jak **„Familiada”**. Gra została przygotowana z myślą o wspólnej zabawie w gronie znajomych lub rodziny oraz sprawdzaniu wiedzy w przyjemnej, humorystycznej formie.
-
-Rozgrywkę prowadzi postać inspirowana prowadzącym teleturniej — **Karol SztrasBurger**. Aplikacja rozpoczyna się ekranem powitalnym oraz krótkim żartem, który wprowadza użytkowników w luźny klimat gry.
 
 Autorami projektu są **Jakub Harlacz** oraz **Bartosz Jurkowski**.
 
